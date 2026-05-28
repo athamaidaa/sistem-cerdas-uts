@@ -1,11 +1,5 @@
 import streamlit as st
 import pandas as pd
-import sys
-import os
-
-# Menambahkan trik deteksi jalur otomatis untuk lingkungan Streamlit Cloud
-sys.path.append(os.path.dirname(os.path.abspath(__file__)))
-
 from database import engine
 
 # Inisialisasi status login di session state sebelum hal lain berjalan
